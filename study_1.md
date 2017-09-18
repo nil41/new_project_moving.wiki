@@ -15,4 +15,21 @@ The default service:-
 -Important: The app.yaml file must be located in your application's root directory.
 
 service: service_name   in app.yaml file 
-===========================================================================================
+================================================
+
+-services also called modules.
+
+-Google App Engine project can consist of one or more services. When you created an App Engine, it comes with a default service named default. You can add additional services to the application where each service have the following characteristics:
+
+-Code Isolation: each service’s code is independent
+-Shared Data: Datastore and Memcache are shared between services, however namespaces can be used -to isolate data selectively.
+-Separate logs for each service and version
+-Each service can have different runtime (Python, Go, Java, etc.)
+-Each service can have different performance (CPU & RAM) and scaling settings
+-Each service can have multiple versions
+
+HOW TO CREATE NEW SERVICE:-
+Ref:- https://code.luasoftware.com/tutorials/google-app-engine/how-to-create-and-deploy-app-engine-service/
+
+https://cloud.google.com/appengine/docs/standard/python/an-overview-of-app-engine
+
