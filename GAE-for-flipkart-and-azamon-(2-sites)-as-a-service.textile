@@ -8,7 +8,7 @@ create 2 folders       1.amazon   2.flipkart
 
 for flipkart:-
 goto flipkart folder
-create 2 files 1. aap.yaml   2.main.py 
+create 2 files 1. app.yaml   2.main.py 
 
 -----app.yaml-----------
 runtime: python27
