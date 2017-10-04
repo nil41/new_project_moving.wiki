@@ -1,0 +1,9 @@
+PROJECT_ID="test-2-179209"
+gcloud config set project ${PROJECT_ID}
+gcloud auth login
+BUCKET="sep26_bucket_for_poc_ds"
+
+
+gcloud beta datastore export --namespaces="DEMO_1" gs://${BUCKET}
+
+gcloud beta datastore import gs://${BUCKET}/2017-10-04T08:48:16_68368/2017-10-04T08:48:16_68368.overall_export_metadata
